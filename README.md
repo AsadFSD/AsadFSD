@@ -1,35 +1,38 @@
-# Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="28" alt="Wave" /> I'm Asad Omer
-
+# Hi, there nice to see you here. <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="28" alt="Wave" /> 
+# Yes, i took my time writing this. no AI here. Tehe
 ### Software Developer · Computer Science Graduate (2026)
-
-I build web apps with React and Node.js, analyze data with Python, practice algorithms, and am learning how to build small AI models. Daily Linux user based in Multan, Pakistan.
+So, 
+I build web apps, analyze data with Python, practice algorithms, and learning how to build small AI models and i am very curios about Cyber-security.
+and i LOVE chess and lingual languages
 
 - 📊 **Data Analysis:** Cleaning and exploring datasets using Python, Pandas, and NumPy
 - 🧠 **Algorithms:** Data Structures and problem solving in C++, Java, and Python
 - 🤖 **Small AI Models:** Learning machine learning basics with Scikit-learn and Python
 - 💻 **Web Apps:** React, Vite, Tailwind CSS, Node.js, Express, MongoDB, and PostgreSQL
 
+ Do check out my portfolio and if you like it reach out :D
 [Portfolio ↗](https://asadomer.vercel.app/) · [Email ↗](mailto:asadomer521@gmail.com) · [LinkedIn ↗](https://www.linkedin.com/in/asad-omer)
 
 ---
 
 ### Projects
 
-- **[GoldenNotes ↗](https://goldennotes.vercel.app)** — Browser Markdown notes app with checklists, wiki-links, and a note graph.
-- **[BoxKit ↗](https://boxkit.vercel.app/)** — Daily browser tools: QR maker, JSON/text tools, and unit converters.
-- **[SkyCast ↗](https://skycasting.vercel.app/)** — Live weather app with hourly and 5-day forecasts.
-- **Invialo** — Real-time group chat app with user login.
-- **Stockfish Chess** — Desktop Python chess app with Stockfish move hints.
-
+- **AutoTrack** — A full vehicle record and maintenance system with a lot more features, and a FYP project.
+- **[GoldenNotes ↗](https://goldennotes.vercel.app)** — I was inspired by Obsidian and wanted to create a browser version. 
+- **[BoxKit ↗](https://boxkit.vercel.app/)** — The goal was to get everything in one place, although a meager attempt but still worth a try.
+- **[SkyCast ↗](https://skycasting.vercel.app/)** — One of my starred project, It is being actively updated and more features will be updated. ;)
+- **Invialo** — Used socket.io to learn how it works.
+- **Stockfish Chess** — it was a hobby build.
+- More project's will pop-out soon. as i hoard them and forget to upload ugghhh :p
 ---
 
 ### Skills & Tools
 
 - **Data & AI:** Python, Pandas, NumPy, Scikit-learn, Data Analysis, Small AI Models (Learning)
 - **Web:** React, Vite, HTML, CSS, Tailwind CSS, Node.js, Express, REST APIs
-- **Databases:** MongoDB, PostgreSQL
-- **Core CS & Languages:** Data Structures, Algorithms, JavaScript, TypeScript, C++, Java
-- **Tools:** Git, GitHub, Postman, VS Code, Linux
+- **Databases:** PostgreSQL, Sql
+- **Core CS & Languages:** Data Structures, Algorithms, JavaScript, Python(obviosuly)
+- **Tools:** Git, GitHub, Postman, VS Code, Linux (Lowkey, linux is goated. imo 🐧)
 
 <p align="left">
   <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" title="Python"/></a>
