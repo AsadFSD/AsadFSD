@@ -1,5 +1,5 @@
 # Hi, there nice to see you here. <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="28" alt="Wave" /> 
-Yes, i took my time writing this. no AI here.
+Yes, I took my time writing this. no AI here.
 ### Software Developer · Computer Science Graduate (2026)
 So, I am Asad Omer and I build web apps, analyze data with Python, practice algorithms, and learning how to build small AI models and i am very curios about Cyber-security. I LOVE chess and learning lingual languages and anime (hooked on Initial-D).
 
