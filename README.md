@@ -15,6 +15,7 @@ So, I am Asad Omer and I build web apps, analyze data with Python, practice algo
 
 ### Projects
 
+- **[GanjinaUrdu ↗](https://huggingface.co/datasets/Asadbuilds/GanjinaUrdu)** ([Code ↗](https://github.com/AsadFSD/Ganjina)) — Open Nastaliq Urdu dataset with 1.65M cleaned documents (887.5M words, ~2.73B tokens, 94.6% permissive-licensed) across heritage texts, Urdu Wikipedia, and deduplicated web data, built with a zero-dependency Python normalizer.
 - **AutoTrack** — A full vehicle record and maintenance system with a lot more features, and a FYP project.
 - **[GoldenNotes ↗](https://goldennotes.vercel.app)** — I was inspired by Obsidian and wanted to create a browser version. 
 - **[BoxKit ↗](https://boxkit.vercel.app/)** — The goal was to get everything in one place, although a meager attempt but still worth a try.
@@ -26,7 +27,7 @@ So, I am Asad Omer and I build web apps, analyze data with Python, practice algo
 
 ### Skills & Tools
 
-- **Data & AI:** Python, Pandas, NumPy, Scikit-learn, Data Analysis, Small AI Models (Learning)
+- **Data & AI:** Python, Pandas, NumPy, Scikit-learn, Hugging Face, NLP Datasets, Data Analysis, Small AI Models (Learning)
 - **Web:** React, Vite, HTML, CSS, Tailwind CSS, Node.js, Express, REST APIs
 - **Databases:** PostgreSQL, Sql
 - **Core CS & Languages:** Data Structures, Algorithms, JavaScript, Python(obviosuly)
